@@ -1,9 +1,9 @@
 # Sanjeevani Physiotherapy & Rehabilitation Centre: Website
 
-A modern, responsive, frontend-only website for a physiotherapy and rehabilitation centre, built with **React.js** and **React Router** as the first technical assessment for the **Web Development Intern** position.
+A modern, responsive, frontend-only website for a physiotherapy and rehabilitation centre, built with **React.js** and **React Router** as the first technical assessment for the **Web Development Intern / Trainee** position.
 
-- **Live website:** `ADD-YOUR-DEPLOYED-URL-HERE`
-- **GitHub repository:** `ADD-YOUR-REPO-URL-HERE`
+- **Live website:** [https://physiotheraphy8.netlify.app/](https://physiotheraphy8.netlify.app/) (deployed on Netlify)
+- **GitHub repository:** [https://github.com/vishal1722/Physiotheraphy-Assigment](https://github.com/vishal1722/Physiotheraphy-Assigment)
 
 ---
 
@@ -174,7 +174,7 @@ Built mobile-friendly with fluid grids (`auto-fit` and `minmax`), relative units
 
 ## Deployment
 
-The project is a static single-page app and can be deployed to any static host.
+The live site is deployed on **Netlify**. The project is a static single-page app and can also be deployed to any other static host, such as Vercel.
 
 **Vercel**
 1. Push the repository to GitHub.
@@ -203,7 +203,7 @@ The project is a static single-page app and can be deployed to any static host.
 | Hover and interactive effects with feedback | Done |
 | Frontend only | Done |
 | Consistent branding across pages | Done |
-| GitHub repository and deployed link | See top of this file |
+| GitHub repository and deployed link | Done (Netlify, links at the top of this file) |
 
 ## Notes and limitations
 - The centre's name, phone number, email, address, specialists and testimonials are **fictional sample content** created for this assessment.
